@@ -1,0 +1,1 @@
+Fan Speed: the range of the slider in the Home app is from 0 to 102. 101 and 102 means 'Auto' in the Midea AC devices, so set the slider according to this.
